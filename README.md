@@ -31,6 +31,9 @@ I received the **AAAI 2026 Outstanding Paper Award** and the **WAIC 2026 Youth O
 - **[Resource2Skill](https://github.com/microsoft/Resource2Skill)** — Distills tutorials, videos, code, and other human-created multimodal resources into reusable, executable agent skills. [![Stars](https://img.shields.io/github/stars/microsoft/Resource2Skill?style=flat-square&label=stars)](https://github.com/microsoft/Resource2Skill/stargazers)<br>
   **Awards:** 2026 Microsoft Global Hackathon — Greater China Region Outstanding Project Award; Shanghai Outstanding Project Award ([Credly badge](https://www.credly.com/badges/0d80e26a-55ac-4877-ac84-b300b035f39c)).
 - **[SkillLens](https://github.com/microsoft/SkillLens)** — A systematic study of how model-generated skills are produced, consumed, and reused across the skill lifecycle. **NeurIPS 2026.** [![Stars](https://img.shields.io/github/stars/microsoft/SkillLens?style=flat-square&label=stars)](https://github.com/microsoft/SkillLens/stargazers)
+- **[Freehand](https://github.com/microsoft/FreeHand)** — A minimal agent harness that leaves the decisions to the model; highest score at the lowest cost in all 11 settings against Codex, Claude Code, Gemini CLI, OpenCode, Pi, and DeepSeek Harness. #1 Paper of the Day on Hugging Face. [Paper](https://arxiv.org/abs/2612.02442) [![Stars](https://img.shields.io/github/stars/microsoft/FreeHand?style=flat-square&label=stars)](https://github.com/microsoft/FreeHand/stargazers)
+- **[EnvOpt](https://github.com/microsoft/EnvOpt)** — Builds targeted training environments from a policy's failures and trains it with online RL; +16.2 points on average for Qwen3-4B across τ²-Bench, BFCL-v4, and AppWorld. [Paper](https://arxiv.org/abs/2611.41901) [![Stars](https://img.shields.io/github/stars/microsoft/EnvOpt?style=flat-square&label=stars)](https://github.com/microsoft/EnvOpt/stargazers)
+- **[EvalOpt](https://github.com/microsoft/EvalOpt)** — Evolves evaluators for open-ended tasks from pairwise human preferences; raises held-out human agreement from 61.5% to 69.6% across 19 domains. [Paper](https://arxiv.org/abs/2612.02431) [![Stars](https://img.shields.io/github/stars/microsoft/EvalOpt?style=flat-square&label=stars)](https://github.com/microsoft/EvalOpt/stargazers)
 
 ### Multimodal learning and generation
 
@@ -48,6 +51,7 @@ I received the **AAAI 2026 Outstanding Paper Award** and the **WAIC 2026 Youth O
 
 ## News, talks & interviews
 
+- **Dec 2026 · Open-source releases:** [Freehand](https://github.com/microsoft/FreeHand) (#1 Paper of the Day on Hugging Face), [EnvOpt](https://github.com/microsoft/EnvOpt), and [EvalOpt](https://github.com/microsoft/EvalOpt).
 - **Nov 2026 · Paper acceptance:** [ReasonGen-R1](https://arxiv.org/abs/2505.24875) accepted to **TMLR 2026**.
 - **Oct 2026 · Paper acceptances:** 4 papers accepted to **NeurIPS 2026**.
 - **Aug 2026 · Paper acceptances:** 2 papers accepted to **EMNLP 2026**.
