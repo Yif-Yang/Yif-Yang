@@ -31,7 +31,7 @@ I received the **AAAI 2026 Outstanding Paper Award** and the **[WAIC 2026 Youth 
 - **[Resource2Skill](https://github.com/microsoft/Resource2Skill)** — Distills tutorials, videos, code, and other human-created multimodal resources into reusable, executable agent skills. [![Stars](assets/stars/microsoft__Resource2Skill.svg)](https://github.com/microsoft/Resource2Skill/stargazers)<br>
   **Awards:** 2026 Microsoft Global Hackathon — Greater China Region Outstanding Project Award; Shanghai Outstanding Project Award ([Credly badge](https://www.credly.com/badges/0d80e26a-55ac-4877-ac84-b300b035f39c)).
 - **[SkillLens](https://github.com/microsoft/SkillLens)** — A systematic study of how model-generated skills are produced, consumed, and reused across the skill lifecycle. **NeurIPS 2026.** [![Stars](assets/stars/microsoft__SkillLens.svg)](https://github.com/microsoft/SkillLens/stargazers)
-- **[Freehand](https://github.com/microsoft/FreeHand)** — A minimal agent harness that leaves the decisions to the model; highest score at the lowest cost in all 11 settings against Codex, Claude Code, Gemini CLI, OpenCode, Pi, and DeepSeek Harness. #1 Paper of the Day on Hugging Face. [Paper](https://arxiv.org/abs/2612.02442) [![Stars](assets/stars/microsoft__FreeHand.svg)](https://github.com/microsoft/FreeHand/stargazers)
+- **[Freehand](https://github.com/microsoft/FreeHand)** — A minimal agent harness that leaves the decisions to the model; highest score at the lowest cost in all 11 settings against Codex, Claude Code, Gemini CLI, OpenCode, Pi, and DeepSeek Harness. Featured by [QbitAI (量子位)](https://mp.weixin.qq.com/s/wjtjogvmqj-6THBsHZxp4g). [Paper](https://arxiv.org/abs/2612.02442) [![Stars](assets/stars/microsoft__FreeHand.svg)](https://github.com/microsoft/FreeHand/stargazers)
 - **[EnvOpt](https://github.com/microsoft/EnvOpt)** — Builds targeted training environments from a policy's failures and trains it with online RL; +16.2 points on average for Qwen3-4B across τ²-Bench, BFCL-v4, and AppWorld. [Paper](https://arxiv.org/abs/2611.41901) [![Stars](assets/stars/microsoft__EnvOpt.svg)](https://github.com/microsoft/EnvOpt/stargazers)
 - **[EvalOpt](https://github.com/microsoft/EvalOpt)** — Evolves evaluators for open-ended tasks from pairwise human preferences; raises held-out human agreement from 61.5% to 69.6% across 19 domains. [Paper](https://arxiv.org/abs/2612.02431) [![Stars](assets/stars/microsoft__EvalOpt.svg)](https://github.com/microsoft/EvalOpt/stargazers)
 
@@ -51,7 +51,10 @@ I received the **AAAI 2026 Outstanding Paper Award** and the **[WAIC 2026 Youth 
 
 ## News, talks & interviews
 
-- **Dec 2026 · Open-source releases:** [Freehand](https://github.com/microsoft/FreeHand) (#1 Paper of the Day on Hugging Face), [EnvOpt](https://github.com/microsoft/EnvOpt), and [EvalOpt](https://github.com/microsoft/EvalOpt).
+- **Dec 2026 · Upcoming talks:** "Closed-Loop AI Self-Evolution: From Skills and Harnesses to Model Training and Evaluation" at [AICon Beijing 2026](https://aicon.infoq.cn/2026/beijing/speaker/10909) (Dec 18–19), and an invited talk at the [Coding Agent workshop of the 2026 China AI Agent Conference (AgenticAICon)](https://mp.weixin.qq.com/s/HCSaj2Zj5s4cOIi6OxjsXg) in Beijing (Dec 15).
+- **Dec 2026 · Interview:** [Dingjiao One (定焦One) feature on recursive self-improvement (RSI)](https://mp.weixin.qq.com/s/zLq99rC_3mpLgwFUKOXgUw).
+- **Dec 2026 · Open-source releases:** [Freehand](https://github.com/microsoft/FreeHand) ([QbitAI coverage](https://mp.weixin.qq.com/s/wjtjogvmqj-6THBsHZxp4g)), [EnvOpt](https://github.com/microsoft/EnvOpt), and [EvalOpt](https://github.com/microsoft/EvalOpt).
+- **Nov 2026 · InfoQ interview:** ["From Executing Tasks to Finding Problems: Self-Evolving Agents Still Need Research Taste"](https://mp.weixin.qq.com/s/LO-kPlcVakcx7pwlx_ZBYQ), ahead of AICon Beijing 2026.
 - **Nov 2026 · Paper acceptance:** [ReasonGen-R1](https://arxiv.org/abs/2505.24875) accepted to **TMLR 2026**.
 - **Oct 2026 · Paper acceptances:** 4 papers accepted to **NeurIPS 2026**.
 - **Aug 2026 · Paper acceptances:** 2 papers accepted to **EMNLP 2026**.
