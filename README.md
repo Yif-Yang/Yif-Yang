@@ -51,6 +51,7 @@ I received the **[AAAI 2026 Outstanding Paper Award](https://aaai.org/about-aaai
 
 ## News, talks & interviews
 
+- **Dec 2026 · Paper acceptances:** 7 papers accepted to **ICLR 2027**.
 - **Dec 2026 · Recognition:** [SkillOpt](https://github.com/microsoft/SkillOpt) named one of [Turing Post’s Best AI Research Papers of 2026](https://www.turingpost.com/p/best-ai-research-papers-2026); [Freehand](https://github.com/microsoft/FreeHand) selected for [alphaXiv’s Top 100 AI Papers in 2026](https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026).
 - **Dec 2026 · Interview:** [Sinovum (新物种): “Without People, There Is No RSI”](https://mp.weixin.qq.com/s/ihwlSne37_8JP5CXKzAz0g).
 - **Dec 2026 · Talks:** "Closed-Loop AI Self-Evolution: From Skills and Harnesses to Model Training and Evaluation" at [AICon Beijing 2026](https://aicon.infoq.cn/2026/beijing/speaker/10909) (Dec 18–19), and an invited talk at the [Coding Agent workshop of the 2026 China AI Agent Conference (AgenticAICon)](https://mp.weixin.qq.com/s/HCSaj2Zj5s4cOIi6OxjsXg) in Beijing (Dec 15).
